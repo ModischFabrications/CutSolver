@@ -31,6 +31,7 @@ image.
 Send POST-Requests to `[localhost]/solve` to get your results, see `/docs` for further information.
 
 Also see [example job and result](/tests/res) from tests.
+If your supplier offers several board lengths, you can [compare buying one size at a time](docs/stock-sweep/README.md).
 
 ### Quick API Example (CLI)
 
